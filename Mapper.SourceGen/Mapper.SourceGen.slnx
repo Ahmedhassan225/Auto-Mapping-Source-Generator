@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Mapper.SourceGen.Abstractions/Mapper.SourceGen.Abstractions.csproj" />
+    <Project Path="src/Mapper.SourceGen/Mapper.SourceGen.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/Mapper.Sample/Mapper.Sample.csproj" />
+  </Folder>
+</Solution>
